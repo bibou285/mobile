@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">IMC1</string>
+    <string name="imc">IMC</string>
+    <string name="taille">Taille</string>
+    <string name="en_kg">en kg</string>
+    <string name="poids">Poids</string>
+    <string name="en_cm">en cm</string>
+    <string name="login">Login</string>
+    <string name="authentification">Authentification</string>
+    <string name="password">Password</string>
+    <string name="deconnexion">Deconnexion</string>
+</resources>
